@@ -1,4 +1,4 @@
-I am using Node-RED to configure the homebridge
+I am using Node-RED to configure the homebridge and do some tests with MQTT.
 
 ## response from homebridge
 ![hb](https://github.com/vojj/BoatControl/blob/main/images/hb_response.png)
@@ -14,7 +14,7 @@ Payload:
     "service": "Switch"
 }
 ```
-With On/Off you will be able to test the connection and reaction.
+With On/Off, you will be able to test the connection and reaction.
 
 ## add service Speed1
 ![](https://github.com/vojj/BoatControl/blob/main/images/hb_speed1.png)
@@ -30,7 +30,7 @@ Payload:
 }
 ```
 
-With On/Off you will be able to test the connection and reaction.
+With On/Off, you will be able to test the connection and reaction.
 
 ## add service Speed2
 Topic: homebridge/to/add
