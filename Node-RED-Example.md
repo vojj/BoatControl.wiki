@@ -14,6 +14,7 @@ Payload:
     "service": "Switch"
 }
 ```
+With On/Off you will be able to test the connection and reaction.
 
 ## add service Speed1
 ![](https://github.com/vojj/BoatControl/blob/main/images/hb_speed1.png)
@@ -28,6 +29,8 @@ Payload:
     "Brightness": "default"
 }
 ```
+
+With On/Off you will be able to test the connection and reaction.
 
 ## add service Speed2
 Topic: homebridge/to/add
