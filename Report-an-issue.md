@@ -1,6 +1,6 @@
 * Problem statement?
 
-* Which version i uses?
+* Which version I am using?
 
 * What I expecteted?
 
