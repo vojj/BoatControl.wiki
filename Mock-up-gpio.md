@@ -14,4 +14,4 @@ class Gpio_mock(object):
         self.pin = pin
         self.value = False
 ```
-With this class, you can do what you can imagine. But, first, add a UI to simulate input and output. May I will do this later.
+With this class, you can do what you can imagine. But, first, add a UI to simulate your inputs and outputs. May I will do this later.
